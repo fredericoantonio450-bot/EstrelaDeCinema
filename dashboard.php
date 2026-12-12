@@ -16,7 +16,7 @@
   $user = new User();
   $userDao = new UserDao($conn, $BASE_URL);
   $movieDao = new MovieDAO($conn, $BASE_URL);
-  $reviewDao = new ReviewDao($conn); 
+  $reviewDao = new ReviewDao($conn, $BASE_URL); 
 
   // ===== VERIFICAÇÃO DE LOGIN =====
   // Verifica se o token do usuário é válido (usuário autenticado)
