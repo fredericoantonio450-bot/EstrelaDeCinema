@@ -13,7 +13,7 @@ require_once("models/Message.php");
 require_once("dao/UserDAO.php");
 require_once("dao/MovieDAO.php");
 
-// ================= INSTÂNCIAS =================
+// ================= INSTÂNCIAS ================= 
 // Classe de mensagens (feedback ao usuário)
 $message = new Message($BASE_URL);
 
