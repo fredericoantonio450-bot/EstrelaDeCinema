@@ -210,7 +210,12 @@ function MovieSection({title, movies } : MovieSectionProps){
                      ×
                 </button>
 
-                <img src={selectedMovie.poster} alt={`Pôster de ${selectedMovie.title}`} />
+                {selectedMovie.poster && (
+                    <img
+                        src={selectedMovie.poster}
+                        alt={`Pôster de ${selectedMovie.title}`}
+                    />
+                    )}
 
                 <div className="modal-information">
                     <h2>{selectedMovie.title}</h2>

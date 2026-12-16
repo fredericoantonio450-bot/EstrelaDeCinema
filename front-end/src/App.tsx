@@ -1,12 +1,12 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import MovieSection from "./components/MovieSection";
+
 import movies from "./data/movies";
 
-import './App.css'
+import "./App.css";
 
 function App() {
-  
   return (
     <div className="app">
       <Header />
@@ -15,12 +15,12 @@ function App() {
         <Hero />
 
         <MovieSection
-        title="Filmes em destaque"
-        movies={movies}
+          title="Filmes em destaque"
+          movies={movies}
         />
       </main>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
